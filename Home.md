@@ -1,1 +1,3 @@
-Welcome to the SolutionBank wiki!
+Solution Bank 의 위키에 오신 것을 환영합니다!
+
+오른쪽 사이드바에서 원하는 문서를 찾아보세요 😄 
